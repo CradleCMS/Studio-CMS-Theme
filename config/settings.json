@@ -1,9 +1,9 @@
 {
-  "name": "Landing-page canvas",
-  "version": "1.0.0",
+  "name": "Studio CMS theme",
+  "version": "0.1.0",
   "developer": "Cradle Systems",
-  "description": "Empty index-page theme, for quick launches of landing-pages",
-  "source": "https://github.com/CradleCMS/Landing-page-canvas",
+  "description": "One page layout with menu",
+  "source": "https://github.com/CradleCMS/Studio-CMS-Theme",
   "homepage": "https://cradlecms.com",
   "support": "mailto:hi@cradlecms.com",
   "sections": [
