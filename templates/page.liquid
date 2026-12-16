@@ -1,6 +1,6 @@
 <section>
     <h1>{{ meta.h1 }}</h1>
-    <div id="main-content" class="{{ page.format }}">
+    <div class="body-text" class="{{ page.format }}">
     {% if allTags contains '!render' %}
       {{ page.html | render }}
     {% else %}

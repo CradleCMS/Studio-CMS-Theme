@@ -9,25 +9,25 @@ dialog.amodal {
     background-color: var(--bg-nav);
 }
 .nav-trigger-container {
-  z-index: 10;
-  position: fixed;
-  top: 0;
-  right: 0;
-  width: 200px;
-  height: 200px;
-  color: var(--tc-nav);
+    z-index: 10;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 150px;
+    height: 150px;
+    color: var(--tc-nav);
 }
 .nav-trigger-container .nav-trigger-background {
-  background-color: var(--btn-index-bg);
-  height: 100%;
-  width: 100%;
-  transform: rotate(45deg) translateY(-80%);
-  transition: transform 1s;
+    background-color: var(--btn-index-bg);
+    height: 100%;
+    width: 100%;
+    transform: rotate(45deg) translateY(-80%);
+    transition: transform 1s;
 }
 .nav-trigger-container .nav-trigger {
-  position: absolute;
-  top: 23px;
-  right: 23px;
+    position: absolute;
+    top: 13px;
+    right: 13px;
 }
 ul.menu {
   list-style: none;
@@ -48,7 +48,7 @@ ul.menu {
   color: var(--tc-nav);
   cursor: pointer;
   line-height: 40px;
-   animation: 0.3s linear 0s 1 normal sunrise;
+   animation: 0.5s ease-in 0s 1 normal sunrise;
 }
 @media only screen and (max-width: 680px) {
   ul.menu {
@@ -167,7 +167,7 @@ main .index .hero-button {
   position: absolute;
   left: 0;
   border-bottom: 3px solid var(--btn-index-txt);
-  width: 100%;
+  width: 90%;
   height: 0;
   top: 50%;
   transform: translate3d(-100%, 0, 0);
@@ -176,7 +176,7 @@ main .index .hero-button {
 
 .meat {
   animation: burger-in-meat 0.5s;
-  transform: translate3d(0, -9px, 0);
+  transform: translate3d(0, -7px, 0);
 }
 
 .tomato {
@@ -186,7 +186,7 @@ main .index .hero-button {
 
 .salad {
   animation: burger-in-salad 0.5s;
-  transform: translate3d(0, 9px, 0);
+  transform: translate3d(0, 7px, 0);
 }
 
 @keyframes burger-in-meat {
